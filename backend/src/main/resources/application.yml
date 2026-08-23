@@ -1,0 +1,37 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: ${DATABASE_URL:jdbc:mysql://localhost:3306/nova_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC}
+    username: ${DATABASE_USERNAME:root}
+    password: ${DATABASE_PASSWORD:}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+        format_sql: true
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+# Custom application properties
+app:
+  jwt:
+    secret: ${JWT_SECRET:407f3f382b6b6c7a7b8e1f2a3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f}
+    expiration-ms: 86400000 # 24 hours
+  upload:
+    dir: uploads
+  ai:
+    preferred-provider: ${PREFERRED_AI_PROVIDER:groq}
+    groq-key: ${GROQ_API_KEY:}
+  market:
+    api-key: ${MARKET_API_KEY:}
+  storage:
+    url: ${STORAGE_URL:http://localhost:8080/api/files/}

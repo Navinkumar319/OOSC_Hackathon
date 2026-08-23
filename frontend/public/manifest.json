@@ -1,0 +1,9 @@
+{
+  "short_name": "NOVA",
+  "name": "NOVA — AI for Public Good",
+  "start_url": "/",
+  "background_color": "#FAF9F6",
+  "theme_color": "#0F9D58",
+  "display": "standalone",
+  "orientation": "portrait"
+}

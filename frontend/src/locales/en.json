@@ -1,0 +1,53 @@
+{
+  "landing": {
+    "title": "AI should not only be powerful. It should be reachable.",
+    "subtitle": "NOVA brings intelligent decision support, information and opportunities to communities that are often left outside the AI revolution.",
+    "explore": "Explore NOVA",
+    "demo": "Start 90-Second Demo"
+  },
+  "communities": {
+    "heading": "Start with the people.",
+    "subheading": "Select a community workspace below to browse tailored decision-support tools.",
+    "farmer": "Farmer",
+    "farmer_desc": "Empowering agricultural workers with weather risks, crop disease diagnosis, and local mandi prices.",
+    "fisherman": "Fisherman",
+    "fisherman_desc": "Connecting coastal fishermen with ocean forecasts, wave heights, wind alerts, and safety advisories.",
+    "artisan": "Artisan",
+    "artisan_desc": "Helping traditional weavers, potters, and sculptors build digital catalogs and smart pricing models.",
+    "vendor": "Street Vendor",
+    "vendor_desc": "Helping micro-business owners predict local demand and plan stock around community festivals.",
+    "student": "Rural Student",
+    "student_desc": "Providing localized learning, mathematical visualization, and exercises in regional languages.",
+    "pwd": "Person with Disability",
+    "pwd_desc": "Offering voice navigation, text simplification, and accessibility-optimized public scheme matching.",
+    "citizen": "Citizen Portal",
+    "citizen_desc": "Guiding citizens through eligibility requirements and checklists for public services.",
+    "climate": "Climate Affected",
+    "climate_desc": "Delivering disaster preparedness checklists and heatwave/flood warnings."
+  },
+  "dashboard": {
+    "greeting": "Good morning",
+    "signals": "Here are the signals that matter today.",
+    "weather": "Weather Insight",
+    "market": "Market Pricing",
+    "recommendations": "AI Decision Support",
+    "services": "Public Services Match"
+  },
+  "ai_workspace": {
+    "title": "NOVA Intelligence",
+    "placeholder": "Ask anything or press the microphone to speak...",
+    "context": "Active Context",
+    "signals": "Live Signals",
+    "confidence": "AI Confidence",
+    "sources": "Validated Sources"
+  },
+  "common": {
+    "offline": "LIMITED CONNECTIVITY",
+    "online": "ONLINE",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "language": "Language",
+    "save": "Save Changes",
+    "back": "Back"
+  }
+}
