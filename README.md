@@ -40,7 +40,6 @@ Instead of providing the same response to everyone, NOVA understands the user's 
 - 👤 Government Scheme Discovery
 - 🌍 Climate Risk Assistance
 - 🛡️ Admin Dashboard
-- 🌐 English and Tamil support
 
 ## Tech Stack
 
