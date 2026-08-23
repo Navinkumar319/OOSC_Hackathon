@@ -113,7 +113,7 @@ const AiWorkspace: React.FC = () => {
         if ('speechSynthesis' in window) {
           window.speechSynthesis.cancel();
           const utterance = new SpeechSynthesisUtterance(aiResponse.answer);
-          utterance.lang = language === 'ta' ? 'ta-IN' : 'en-US';
+          utterance.lang = (language as string) === 'ta' ? 'ta-IN' : 'en-US';
           utterance.rate = 1.0;
           utterance.onend = () => setVoiceState('IDLE');
           utterance.onerror = () => setVoiceState('IDLE');
@@ -152,7 +152,7 @@ const AiWorkspace: React.FC = () => {
       const recognition = new SpeechRecognition();
       recognition.continuous = false;
       recognition.interimResults = true;
-      recognition.lang = language === 'ta' ? 'ta-IN' : 'en-IN';
+      recognition.lang = (language as string) === 'ta' ? 'ta-IN' : 'en-IN';
 
       recognition.onstart = () => {
         setVoiceState('LISTENING');

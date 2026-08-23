@@ -1,7 +1,7 @@
 import React from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import { useLanguage } from '../context/LanguageContext';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Sparkles, Activity, Globe, ShieldCheck } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 const Landing: React.FC = () => {
